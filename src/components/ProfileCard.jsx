@@ -21,19 +21,20 @@ function ProfileCard() {
     const logger = () => console.log(`Clicked on ${link.name}`)
 
     return (
-        <div className='flex sm:block  md:inline lg:block  flex-col items-center border border-green-700 rounded-[10px] p-[10px] bg-grey-500 w-[20%]'>
+        <div className="flex flex-col items-center rounded-xl p-6 bg-gray-800 w-[350px]">
             <Avatar 
                 src={avatarSrc} 
                 alt={avatarDesc} 
+                className="w-28 h-28 rounded-full mb-4"
             />
 
-            <Bio 
+            <Bio className=''
                 name={name} 
                 location={location} 
                 hobbies={hobbies} 
             />
 
-            <div className='button-holder'>
+            <div className="flex flex-col items-center gap-2 mt-4 w-full">
                 {socialLinks.map(link => {
                     return (
                         <Button 
@@ -49,3 +50,23 @@ function ProfileCard() {
 }  
 
 export default ProfileCard;
+
+
+// .box {
+//     background-color: var(--grey-800);
+//     width: 50%;
+    
+
+//     border-width: 2px;
+//     border-style: solid;
+//     border-color: red;
+//     border-radius: 20px;
+
+//     margin: 40px auto;
+//     padding: 20px;
+
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+//     gap: 20px;
+// }

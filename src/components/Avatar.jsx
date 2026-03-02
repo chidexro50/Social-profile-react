@@ -1,8 +1,9 @@
-
+import image from "../assets/avatar-jessica.jpeg";
 
 function Avatar({ src, alt}) {
     return(
-        <img src={src} alt={alt} className="img"/>
+        <img src={image} alt="image" className="img"/>
+        
     )
 }
 
